@@ -4,20 +4,60 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zlarbonk</title>
-  <meta name="description" content="Zlarbonk: a mobile trading game. Harvest. Forge. Fight. Trade.">
+  <meta name="description" content="Zlarbonk: a mobile trading game. Harvest resources, forge weapons, fight bosses and trade everything on the Glorvax.">
+  <meta property="og:title" content="Zlarbonk">
+  <meta property="og:description" content="Harvest. Forge. Fight. Trade.">
+  <meta property="og:image" content="https://zlarbonk.xyz/img/alien.webp">
   <link rel="icon" href="/icon.webp">
   <link rel="stylesheet" href="/style.css">
 </head>
-<body>
-  <main class="home">
-    <img src="/icon.webp" alt="Zlarbonk app icon">
-    <h1>ZLARBONK</h1>
-    <p class="muted">Harvest. Forge. Fight. Trade.</p>
-    <p class="links">
+<body class="landing">
+  <header class="hero">
+    <img class="hero__alien" src="/img/alien.webp" alt="A Zlarbonki alien in armour, with eight tentacles">
+    <h1 class="hero__title">ZLARBONK</h1>
+    <p class="hero__tag">Harvest. Forge. Fight. Trade.</p>
+    <p class="hero__soon">A mobile trading game · Coming soon to Android</p>
+  </header>
+
+  <main class="pillars">
+    <section class="pillar">
+      <img src="/img/harvest.webp" alt="A Pibbrum resource tile" loading="lazy">
+      <div>
+        <h2>Harvest</h2>
+        <p>Explore your realm and harvest resources from its tiles.</p>
+      </div>
+    </section>
+    <section class="pillar">
+      <img src="/img/forge.webp" alt="The Smelter building" loading="lazy">
+      <div>
+        <h2>Forge</h2>
+        <p>Turn resources into materials in the Smelter, and materials into Prullox and Zaff weapons in your workshops.</p>
+      </div>
+    </section>
+    <section class="pillar">
+      <img class="pillar__card" src="/img/fight.webp" alt="A boss on its planet" loading="lazy">
+      <div>
+        <h2>Fight</h2>
+        <p>Take your weapons to the bosses, each on its own planet. Win rounds for Flurbels, materials and rare items.</p>
+      </div>
+    </section>
+    <section class="pillar">
+      <img class="pillar__card" src="/img/trade.webp" alt="An Elder Zaff weapon" loading="lazy">
+      <div>
+        <h2>Trade</h2>
+        <p>Buy and sell everything on the Glorvax: a real market with an order book, run by the players.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="landing__footer">
+    <img src="/icon.webp" alt="" width="40" height="40">
+    <p>
       <a href="/privacy/">Privacy policy</a>
       <a href="/delete-account/">Delete your account</a>
       <a href="mailto:info@zlarbonk.xyz">Contact</a>
     </p>
-  </main>
+    <p class="muted">Zlarbonk by Lucent</p>
+  </footer>
 </body>
 </html>

@@ -36,3 +36,60 @@ ul { padding-left: 22px; }
 .links a { display: inline-block; margin: 8px 12px; min-height: 44px; line-height: 44px; }
 .back { display: inline-block; min-height: 44px; line-height: 44px; margin-bottom: 8px; }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+
+/* Home page */
+.landing { background: #19122d; }
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 40px 20px 56px;
+  background:
+    linear-gradient(to bottom, rgba(25, 18, 45, 0) 55%, #19122d 100%),
+    url("/img/sky.webp") center top / cover no-repeat;
+}
+.hero__alien {
+  display: block;
+  width: min(78vw, 420px);
+  height: auto;
+  margin: 0 auto;
+  /* Transparent layers from the game's 2D alien; a soft glow lifts it off the sky. */
+  filter: drop-shadow(0 0 28px rgba(94, 230, 224, 0.22)) drop-shadow(0 12px 18px rgba(0, 0, 0, 0.5));
+}
+.hero__title {
+  font-size: clamp(38px, 11vw, 64px);
+  letter-spacing: 0.14em;
+  margin: 4px 0 0;
+  text-shadow: 0 0 24px rgba(94, 230, 224, 0.45);
+}
+.hero__tag { font-size: 20px; margin: 8px 0 4px; color: var(--accent); }
+.hero__soon { color: var(--muted); margin: 0; }
+.pillars {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 8px 20px 24px;
+  display: grid;
+  gap: 16px;
+}
+@media (min-width: 720px) {
+  .pillars { grid-template-columns: 1fr 1fr; }
+}
+.pillar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 14px;
+}
+.pillar img {
+  flex: 0 0 auto;
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+}
+.pillar img.pillar__card { object-fit: cover; border-radius: 10px; }
+.pillar h2 { margin: 0 0 4px; font-size: 20px; }
+.pillar p { margin: 0; color: var(--muted); }
+.landing__footer { text-align: center; padding: 24px 20px 48px; margin: 0; }
+.landing__footer img { border-radius: 10px; }
+.landing__footer a { display: inline-block; margin: 0 10px; min-height: 44px; line-height: 44px; }
