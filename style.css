@@ -47,13 +47,15 @@ footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
     linear-gradient(to bottom, rgba(25, 18, 45, 0) 55%, #19122d 100%),
     url("/img/sky.webp") center top / cover no-repeat;
 }
-.hero__alien {
+.hero__art {
   display: block;
-  width: min(78vw, 420px);
+  /* The edges of the picture fade out, so on a phone it may run to the screen edge. */
+  width: min(calc(100% + 40px), 760px);
   height: auto;
   margin: 0 auto;
-  /* Transparent layers from the game's 2D alien; a soft glow lifts it off the sky. */
-  filter: drop-shadow(0 0 28px rgba(94, 230, 224, 0.22)) drop-shadow(0 12px 18px rgba(0, 0, 0, 0.5));
+}
+@media (max-width: 719px) {
+  .hero__art { margin: 0 -20px; }
 }
 .hero__title {
   font-size: clamp(38px, 11vw, 64px);
